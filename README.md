@@ -2,6 +2,8 @@
 
 ![Abertura do site: Kaique Lima, Desenvolvedor Full Stack](img/capa.jpg)
 
+**[Abrir o site](https://portfolio-kaique-sigma.vercel.app/)**
+
 Meu site pessoal, em HTML, CSS e JavaScript puro, sem framework e sem etapa de build. Tem tema claro e escuro e se ajusta de celular a monitor ultrawide.
 
 ## Como rodar
