@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaique Lima, desenvolvedor Full Stack</title>
+<meta name="description" content="Portfólio de Kaique Lima, desenvolvedor Full Stack em Franca, SP. Sistemas, bancos de dados e APIs com Go, C#, Delphi e SQL Server.">
+<meta name="theme-color" content="#111111">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Kaique Lima, desenvolvedor Full Stack">
+<meta property="og:description" content="Sistemas, bancos de dados e APIs com Go, C#, Delphi e SQL Server.">
+<meta property="og:image" content="img/capa.jpg">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilo.css">
+<script>try { document.documentElement.dataset.tema = localStorage.getItem('tema') || 'escuro'; } catch (e) {}</script>
+</head>
+<body>
+<a class="pular" href="#projetos">Ir para os projetos</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio">Kaique Lima</a>
+  <nav aria-label="Seções">
+    <a href="#projetos">Projetos</a>
+    <a class="so-grande" href="#habilidades">Habilidades</a>
+    <a class="so-grande" href="#experiencia">Experiência</a>
+    <a href="#sobre">Sobre</a>
+    <a class="fale" href="#contato">Fale comigo</a>
+  </nav>
+  <button class="tema" type="button" aria-label="Trocar entre tema claro e escuro">
+        <svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/></svg>
+        <svg class="lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2z"/></svg>
+      </button>
+</header>
+
+<main>
+  <section id="inicio" class="abertura">
+    <canvas id="anel" aria-hidden="true"></canvas>
+    <div class="abertura-texto">
+      <h1>Kaique Lima</h1>
+      <p>Desenvolvedor Full Stack</p>
+      <div class="acoes"><a class="cheio" href="#projetos">Ver projetos</a><a href="curriculo-kaique-lima.pdf">Ver currículo</a></div>
+    </div>
+    <p class="resumo">Construo sistemas, bancos de dados e APIs com Go, C#, Delphi e SQL Server.</p>
+  </section>
+
+  <section id="projetos" class="bloco palco anima">
+    <div class="texto">
+      <p class="rotulo">Em desenvolvimento</p>
+      <h2>Impressão 3D que aprende com os erros</h2>
+      <p class="descricao">A ideia: cada peça que falha fica registrada. Na próxima parecida, uma API conversa com o Claude Code, ajusta o Bambu Studio e explica cada mudança. A última conferência é sempre de uma pessoa.</p>
+      <p>Go, PostgreSQL, TypeScript, Claude Code</p>
+    </div>
+    <div class="cena" role="img" aria-label="Prévia: no notebook, um vaso sendo impresso ao lado da conversa com o Claude Code. No celular, a pergunta Como ficou?">
+      <div class="celular" aria-hidden="true"><div class="aro"><i class="botao b1"></i><i class="botao b2"></i><i class="botao b3"></i><div class="visor">
+        <div class="estado"><span>9:41</span><i class="ilha"></i><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5.5h3V12H5zM10 3h3v9h-3zM15 0h3v12h-3z"/><rect x="25.5" y=".7" width="17" height="10.6" rx="3" fill="none" stroke="currentColor"/><rect x="27.5" y="2.7" width="10" height="6.6" rx="1.4"/><path d="M44 4v4c1.400 0 1.400-4 0-4z"/></svg></div>
+        <div class="app"><span class="fraco">Vaso em PETG</span><div class="pergunta">Como ficou?</div>
+          <div class="foto-peca"><svg class="impressora pronta" viewBox="30 40 140 150"></svg></div>
+          <div class="opcoes"><span class="marcada">Deu certo</span><span>Empenou</span><span>Soltou</span><span>Fez fio</span></div>
+          <div class="salvar">Salvar resultado</div></div>
+        <i class="inicio-ios"></i><i class="reflexo"></i>
+      </div></div></div>
+      <div class="notebook" aria-hidden="true">
+        <div class="tampa"><div class="vidro">
+          <div class="tela ">
+            <div class="barra"><i></i><i></i><i></i><span>Impressão 3D</span></div>
+            <div class="divide">
+              <div class="palco-peca"><svg class="impressora" viewBox="0 0 200 190"></svg><div class="progresso"><span>Vaso em PETG</span><b class="camada">camada 34 de 48</b></div><div class="trilho"><i></i></div></div>
+              <pre class="terminal"><i>&gt;</i> prepara o vaso.stl em PETG
+
+<i>Buscando peças parecidas...</i>
+A última soltou da mesa.
+
+<b>Ajustes</b>
+aba              <u>5 mm</u>
+1ª camada        <u>mais lenta</u>
+ventoinha        <u>desligada no começo</u>
+
+<b>Pronto.</b> Confira no Bambu
+Studio e imprima.<em></em></pre>
+            </div>
+          </div>
+          <i class="reflexo"></i>
+        </div><i class="webcam"></i></div>
+        <div class="mesa"><div class="deck"><div class="grade"></div><div class="teclado"></div><div class="grade"></div><div class="toque"></div><i class="frente"></i></div></div>
+        <div class="sombra"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco faixa anima">
+    <div class="texto">
+      <p class="rotulo">Iniciação científica, em andamento</p>
+      <h2>Rastrear a dengue com grafos</h2>
+      <p class="descricao">Pesquiso no <span class="junto">Uni-FACEF</span> como fluxo máximo e corte mínimo ajudam a encontrar cadeias de transmissão em São Paulo. O próximo passo é um mapa interativo.</p>
+      <p>Python, dados públicos de saúde</p>
+      <p class="dica">Toque em um ponto da rede para a transmissão começar por ele.</p>
+    </div>
+    <div class="cena">
+      <canvas id="rede" role="img" aria-label="Rede de pontos girando, com a transmissão se espalhando em verde"></canvas>
+    </div>
+  </section>
+
+  <section class="outros anima">
+    <h2>Outros projetos</h2>
+    <div class="trio">
+      <article><svg viewBox="0 0 320 200" aria-hidden="true"><path d="M16 40H304"/><path d="M16 53H304"/><path d="M16 66H304"/><path d="M16 79H304"/><path d="M16 92H304"/><ellipse class="on" cx="60" cy="92" rx="8.500" ry="6" transform="rotate(-20 60 92)"/><path class="haste" d="M67.6 89V54"/><ellipse class="on" cx="104" cy="79" rx="8.500" ry="6" transform="rotate(-20 104 79)"/><path class="haste" d="M111.6 76V41"/><ellipse class="on" cx="148" cy="66" rx="8.500" ry="6" transform="rotate(-20 148 66)"/><path class="haste" d="M155.6 63V28"/><ellipse class="on" cx="192" cy="72.5" rx="8.500" ry="6" transform="rotate(-20 192 72.5)"/><path class="haste" d="M199.6 69.5V34.5"/><ellipse class="on" cx="236" cy="53" rx="8.500" ry="6" transform="rotate(-20 236 53)"/><path class="haste" d="M243.6 50V15"/><rect x="16" y="126" width="24" height="66" rx="3"/><rect x="40" y="126" width="24" height="66" rx="3"/><rect x="64" y="126" width="24" height="66" rx="3" class="on"/><rect x="88" y="126" width="24" height="66" rx="3"/><rect x="112" y="126" width="24" height="66" rx="3"/><rect x="136" y="126" width="24" height="66" rx="3"/><rect x="160" y="126" width="24" height="66" rx="3"/><rect x="184" y="126" width="24" height="66" rx="3"/><rect x="208" y="126" width="24" height="66" rx="3"/><rect x="232" y="126" width="24" height="66" rx="3"/><rect x="256" y="126" width="24" height="66" rx="3"/><rect x="280" y="126" width="24" height="66" rx="3"/><rect class="preta" x="32.5" y="126" width="15" height="40" rx="2"/><rect class="preta" x="56.5" y="126" width="15" height="40" rx="2"/><rect class="preta" x="104.5" y="126" width="15" height="40" rx="2"/><rect class="preta" x="128.5" y="126" width="15" height="40" rx="2"/><rect class="preta" x="152.5" y="126" width="15" height="40" rx="2"/><rect class="preta" x="200.5" y="126" width="15" height="40" rx="2"/><rect class="preta" x="224.5" y="126" width="15" height="40" rx="2"/><rect class="preta" x="272.5" y="126" width="15" height="40" rx="2"/></svg><h3>Pauta</h3><p>App para aprender a ler partitura e tocar piano, no Android e no Windows.</p><small>Flutter, em desenvolvimento</small></article>
+      <article><svg viewBox="0 0 320 200" aria-hidden="true"><circle cx="58" cy="46" r="12" class="on"/><circle cx="92" cy="46" r="12" class="on"/><circle cx="126" cy="46" r="12" class="on"/><circle cx="160" cy="46" r="12" class="on"/><circle cx="194" cy="46" r="12"/><circle cx="228" cy="46" r="12" class="on"/><circle cx="262" cy="46" r="12"/><circle cx="58" cy="82" r="12" class="on"/><circle cx="92" cy="82" r="12" class="on"/><circle cx="126" cy="82" r="12" class="on"/><circle cx="160" cy="82" r="12"/><circle cx="194" cy="82" r="12" class="on"/><circle cx="228" cy="82" r="12" class="on"/><circle cx="262" cy="82" r="12" class="on"/><circle cx="58" cy="118" r="12" class="on"/><circle cx="92" cy="118" r="12" class="on"/><circle cx="126" cy="118" r="12" class="on"/><circle cx="160" cy="118" r="12" class="on"/><circle cx="194" cy="118" r="12" class="on"/><circle cx="228" cy="118" r="12" class="on"/><circle cx="262" cy="118" r="12" class="on"/><circle cx="58" cy="154" r="12" class="on"/><circle cx="92" cy="154" r="12" class="on"/><circle cx="126" cy="154" r="12" class="on"/><circle cx="160" cy="154" r="12"/><circle cx="194" cy="154" r="12"/><circle cx="228" cy="154" r="12"/><circle cx="262" cy="154" r="12"/></svg><h3>RK</h3><p>App de hábitos e lembretes que funciona sem internet.</p><small>Flutter e SQLite, em desenvolvimento</small></article>
+      <article><svg viewBox="0 0 320 200" aria-hidden="true"><g class="pixel"><rect x="8" y="120" width="40" height="64"/><rect class="luz" x="16" y="128" width="8" height="8"/><rect class="luz" x="32" y="128" width="8" height="8"/><rect class="luz" x="16" y="144" width="8" height="8"/><rect class="luz" x="32" y="144" width="8" height="8"/><rect class="luz" x="16" y="160" width="8" height="8"/><rect class="luz" x="32" y="160" width="8" height="8"/><rect x="56" y="80" width="32" height="104"/><rect class="luz" x="64" y="88" width="8" height="8"/><rect class="luz" x="64" y="104" width="8" height="8"/><rect class="luz" x="64" y="120" width="8" height="8"/><rect class="luz" x="64" y="136" width="8" height="8"/><rect class="luz" x="64" y="152" width="8" height="8"/><rect class="luz" x="64" y="168" width="8" height="8"/><rect x="96" y="48" width="48" height="136" class="on"/><rect class="janela" x="104" y="56" width="8" height="8"/><rect class="janela" x="120" y="56" width="8" height="8"/><rect class="janela" x="104" y="72" width="8" height="8"/><rect class="janela" x="120" y="72" width="8" height="8"/><rect class="janela" x="104" y="88" width="8" height="8"/><rect class="janela" x="120" y="88" width="8" height="8"/><rect class="janela" x="104" y="104" width="8" height="8"/><rect class="janela" x="120" y="104" width="8" height="8"/><rect class="janela" x="104" y="120" width="8" height="8"/><rect class="janela" x="120" y="120" width="8" height="8"/><rect class="janela" x="104" y="136" width="8" height="8"/><rect class="janela" x="120" y="136" width="8" height="8"/><rect class="janela" x="104" y="152" width="8" height="8"/><rect class="janela" x="120" y="152" width="8" height="8"/><rect class="janela" x="104" y="168" width="8" height="8"/><rect class="janela" x="120" y="168" width="8" height="8"/><rect x="152" y="104" width="40" height="80"/><rect class="luz" x="160" y="112" width="8" height="8"/><rect class="luz" x="176" y="112" width="8" height="8"/><rect class="luz" x="160" y="128" width="8" height="8"/><rect class="luz" x="176" y="128" width="8" height="8"/><rect class="luz" x="160" y="144" width="8" height="8"/><rect class="luz" x="176" y="144" width="8" height="8"/><rect class="luz" x="160" y="160" width="8" height="8"/><rect class="luz" x="176" y="160" width="8" height="8"/><rect x="200" y="72" width="32" height="112"/><rect class="luz" x="208" y="80" width="8" height="8"/><rect class="luz" x="208" y="96" width="8" height="8"/><rect class="luz" x="208" y="112" width="8" height="8"/><rect class="luz" x="208" y="128" width="8" height="8"/><rect class="luz" x="208" y="144" width="8" height="8"/><rect class="luz" x="208" y="160" width="8" height="8"/><rect x="240" y="136" width="56" height="48"/><rect class="luz" x="248" y="144" width="8" height="8"/><rect class="apagada" x="264" y="144" width="8" height="8"/><rect class="luz" x="280" y="144" width="8" height="8"/><rect class="apagada" x="248" y="160" width="8" height="8"/><rect class="luz" x="264" y="160" width="8" height="8"/><rect class="apagada" x="280" y="160" width="8" height="8"/><rect class="on" x="112" y="32" width="16" height="16"/><rect class="on" x="116" y="16" width="8" height="16"/><path d="M0 184H320"/><rect class="on" x="248" y="24" width="24" height="8"/><rect class="on" x="240" y="32" width="40" height="8"/></g></svg><h3>PomoCity</h3><p>Um pomodoro em que cada sessão de foco ergue um prédio na sua cidade em pixel art.</p><small>JavaScript, em desenvolvimento</small></article>
+    </div>
+  </section>
+
+  <section id="habilidades" class="habilidades">
+    <h2>O que eu uso</h2>
+    <ul class="lista-uso">
+      <li class="ativo">
+        <button type="button" aria-expanded="true" aria-controls="uso-delphi">Delphi</button>
+        <div class="uso" id="uso-delphi"><div class="uso-dentro">
+          <p>É o que mais uso. Mexo em todos os módulos de um ERP para pequenos varejos.</p>
+          <p class="onde">N2 Sistemas</p>
+          <div class="editor"><div class="aba"><i></i><i></i><i></i><span>estoque.pas</span></div><pre data-lingua="delphi" tabindex="0" aria-label="Exemplo de código em Delphi">procedure TVenda.BaixarEstoque;
+var
+  Item: TItemVenda;
+begin
+  for Item in Itens do
+  begin
+    if Item.Produto.Saldo &lt; Item.Quantidade then
+      raise Exception.Create('Sem estoque');
+
+    Item.Produto.Baixar(Item.Quantidade);
+  end;
+end;</pre></div>
+        </div></div>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false" aria-controls="uso-sql">SQL Server</button>
+        <div class="uso" id="uso-sql"><div class="uso-dentro">
+          <p>Consultas, ajustes e análise de dados pelo SSMS. Também faço a modelagem das tabelas.</p>
+          <p class="onde">N2 Sistemas e faculdade</p>
+          <div class="editor"><div class="aba"><i></i><i></i><i></i><span>mais_vendidos.sql</span></div><pre data-lingua="sql" tabindex="0" aria-label="Exemplo de código em SQL Server">-- mais vendidos dos últimos 30 dias
+SELECT TOP 10
+  p.Nome,
+  SUM(i.Quantidade) AS Vendidos,
+  SUM(i.Quantidade * i.Preco) AS Total
+FROM ItemVenda i
+JOIN Produto p ON p.Id = i.ProdutoId
+JOIN Venda v ON v.Id = i.VendaId
+WHERE v.Data &gt;=
+  DATEADD(DAY, -30, GETDATE())
+GROUP BY p.Nome
+ORDER BY Vendidos DESC;</pre></div>
+        </div></div>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false" aria-controls="uso-go">Go</button>
+        <div class="uso" id="uso-go"><div class="uso-dentro">
+          <p>Já fiz APIs REST com ela no trabalho. É a linguagem que escolhi para o projeto de impressão 3D.</p>
+          <p class="onde">N2 Sistemas e projeto próprio</p>
+          <div class="editor"><div class="aba"><i></i><i></i><i></i><span>impressoes.go</span></div><pre data-lingua="go" tabindex="0" aria-label="Exemplo de código em Go">func (a *API) Registrar(
+  w http.ResponseWriter, r *http.Request,
+) {
+  var imp Impressao
+  err := json.NewDecoder(r.Body).Decode(&amp;imp)
+  if err != nil {
+    http.Error(w, "json inválido", 400)
+    return
+  }
+  if err := a.banco.Salvar(imp); err != nil {
+    http.Error(w, "erro ao salvar", 500)
+    return
+  }
+  w.WriteHeader(http.StatusCreated)
+}</pre></div>
+        </div></div>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false" aria-controls="uso-cs">C#</button>
+        <div class="uso" id="uso-cs"><div class="uso-dentro">
+          <p>Uso em aplicações do trabalho, com orientação a objetos.</p>
+          <p class="onde">N2 Sistemas</p>
+          <div class="editor"><div class="aba"><i></i><i></i><i></i><span>Relatorio.cs</span></div><pre data-lingua="cs" tabindex="0" aria-label="Exemplo de código em C#">// total vendido por loja
+var porLoja = vendas
+    .Where(v =&gt; v.Data &gt;= inicio)
+    .GroupBy(v =&gt; v.Loja)
+    .Select(g =&gt; new
+    {
+        Loja = g.Key,
+        Total = g.Sum(v =&gt; v.Valor)
+    })
+    .OrderByDescending(r =&gt; r.Total)
+    .ToList();</pre></div>
+        </div></div>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false" aria-controls="uso-dart">Flutter</button>
+        <div class="uso" id="uso-dart"><div class="uso-dentro">
+          <p>Com ele faço o Pauta e o RK. O RK guarda tudo em SQLite, por isso funciona sem internet.</p>
+          <p class="onde">Projetos próprios</p>
+          <div class="editor"><div class="aba"><i></i><i></i><i></i><span>sequencia.dart</span></div><pre data-lingua="dart" tabindex="0" aria-label="Exemplo de código em Flutter">// quantos dias seguidos o hábito foi feito
+int sequencia(Set&lt;DateTime&gt; feitos, DateTime d) {
+  var total = 0;
+  var dia = DateTime(d.year, d.month, d.day);
+  while (feitos.contains(dia)) {
+    total++;
+    dia = DateTime(dia.year, dia.month, dia.day - 1);
+  }
+  return total;
+}</pre></div>
+        </div></div>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false" aria-controls="uso-py">Python</button>
+        <div class="uso" id="uso-py"><div class="uso-dentro">
+          <p>Uso na iniciação científica, para trabalhar com a dengue em forma de grafo.</p>
+          <p class="onde">Pesquisa no Uni-FACEF</p>
+          <div class="editor"><div class="aba"><i></i><i></i><i></i><span>corte.py</span></div><pre data-lingua="py" tabindex="0" aria-label="Exemplo de código em Python">import networkx as nx
+
+rede = nx.DiGraph()
+rede.add_edge("foco", "A", capacity=4)
+rede.add_edge("foco", "B", capacity=3)
+rede.add_edge("A", "cidade", capacity=2)
+rede.add_edge("B", "cidade", capacity=5)
+
+custo, grupos = nx.minimum_cut(
+    rede, "foco", "cidade"
+)
+print(custo)  # 5</pre></div>
+        </div></div>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false" aria-controls="uso-js">JavaScript</button>
+        <div class="uso" id="uso-js"><div class="uso-dentro">
+          <p>Faço sites com HTML e CSS. Este trecho é a busca que espalha a transmissão na rede da dengue, aqui na página.</p>
+          <p class="onde">Sites</p>
+          <div class="editor"><div class="aba"><i></i><i></i><i></i><span>rede.js</span></div><pre data-lingua="js" tabindex="0" aria-label="Exemplo de código em JavaScript">const distancia = pontos.map(() =&gt; Infinity);
+const fila = [origem];
+distancia[origem] = 0;
+
+while (fila.length) {
+  const atual = fila.shift();
+  for (const v of vizinhos[atual]) {
+    if (distancia[v] &lt; Infinity) continue;
+    distancia[v] = distancia[atual] + 1;
+    fila.push(v);
+  }
+}</pre></div>
+        </div></div>
+      </li>
+    </ul>
+    <dl class="mais-uso">
+      <div><dt>Linguagens</dt><dd>Object Pascal, Go, C#, Java, Dart, JavaScript, Python, T-SQL</dd></div>
+      <div><dt>Dados</dt><dd>SQL Server, SQLite, modelagem, consultas</dd></div>
+      <div><dt>Apps e sites</dt><dd>Flutter, HTML, CSS</dd></div>
+      <div><dt>No dia a dia</dt><dd>Git, APIs REST, orientação a objetos, métodos ágeis</dd></div>
+    </dl>
+  </section>
+
+  <section id="experiencia" class="experiencia anima">
+    <h2>Por onde passei</h2>
+    <div>
+      <h3>Trabalho</h3>
+      <ol>
+        <li><span>2026 até hoje</span><strong>N2 Sistemas</strong><p>Desenvolvedor júnior</p></li>
+        <li><span>2023 a 2026</span><strong>Sicredi</strong><p>Auxiliar administrativo</p></li>
+        <li><span>2021 a 2023</span><strong>FIMM Brasil</strong><p>Atendente</p></li>
+      </ol>
+    </div>
+    <div>
+      <h3>Estudo</h3>
+      <ol>
+        <li><span>2025 até hoje</span><strong>Ciência da Computação</strong><p>Uni-FACEF, em Franca</p></li>
+        <li class="premio"><span>2025</span><strong>1º lugar</strong><p>Maratona de Programação do Uni-FACEF</p></li>
+        <li><span>2020 a 2023</span><strong>Administração</strong><p>FFCL, em Ituverava</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="sobre" class="bloco faixa sobre anima">
+    <img src="img/foto.jpg" alt="Kaique sorrindo" width="160" height="160">
+    <div class="texto">
+      <p class="rotulo">Sobre mim</p>
+      <h2>Oi, eu sou o Kaique</h2>
+      <p>Sou de Franca, no interior de São Paulo. Trabalho como programador na N2 Sistemas e faço Ciência da Computação.</p>
+      <p>Antes disso me formei em Administração e trabalhei três anos na Sicredi. A programação veio depois.</p>
+      <p>Fora do trabalho, estou aprendendo a tocar teclado e jogo basquete.</p>
+    </div>
+  </section>
+
+  <section id="contato" class="contato">
+    <canvas id="anel-contato" aria-hidden="true"></canvas>
+    <div class="contato-texto">
+      <h2>Vamos conversar</h2>
+      <a class="email" href="mailto:kaiquefabio3@gmail.com">kaiquefabio3@gmail.com</a>
+      <button class="copiar" type="button">Copiar e-mail</button>
+      <p class="links">
+        <a href="https://github.com/KaiqueFTLima">GitHub</a>
+        <a href="https://www.linkedin.com/in/kaique-fabio-8994601a1">LinkedIn</a>
+        <a href="curriculo-kaique-lima.pdf">Currículo em PDF</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<script src="js/anel.js"></script>
+<script src="js/aparelhos.js"></script>
+<script src="js/rede.js"></script>
+<script src="js/habilidades.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
