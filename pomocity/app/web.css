@@ -1,0 +1,6 @@
+/* Diferenças da versão pelo navegador. */
+#japanPack{display:none!important}
+body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+/* Abaixo de 16 px, o iPhone aproxima a página ao tocar no campo. */
+@media(pointer:coarse){input,select,textarea{font-size:16px!important}}
+.aviso-web{margin:10px 0 0;font-size:13px;line-height:1.45;color:#5d6c5b;text-align:center}
