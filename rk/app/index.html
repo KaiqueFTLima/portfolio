@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <base href="/rk/app/">
+  <meta charset="UTF-8">
+  <meta name="description" content="Hábitos e lembretes do seu dia, guardados só no seu aparelho.">
+  <meta name="theme-color" content="#f7f9fc" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="RK">
+  <title>RK: hábitos e lembretes</title>
+  <link rel="icon" type="image/png" href="icone-192.png">
+  <link rel="apple-touch-icon" href="icone-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="instalar.css">
+  <style>
+    body{margin:0;background:#f7f9fc}
+    #abrindo{position:fixed;inset:0;display:grid;place-items:center}
+    #abrindo img{width:96px;height:96px;border-radius:22px}
+    @media(prefers-color-scheme:dark){body{background:#000}}
+  </style>
+</head>
+<body>
+  <div id="abrindo"><img src="icone-192.png" alt="Abrindo o RK"></div>
+  <noscript>O RK precisa de JavaScript para abrir.</noscript>
+  <script src="instalar.js"></script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+#instalar{position:fixed;inset:auto 12px calc(24px + env(safe-area-inset-bottom,0px));width:auto;max-width:440px;height:auto;margin:0 auto;padding:18px;box-sizing:border-box;border:0;border-radius:18px;background:#fff;color:#1c2b26;font:16px/1.5 system-ui,sans-serif;text-align:left}
+#instalar::backdrop{background:#0007}
+#instalar p{margin:0 0 14px;color:inherit;font:inherit}
+#instalar div{display:flex;gap:8px;justify-content:flex-end}
+#instalar button{min-height:44px;width:auto;margin:0;padding:0 20px;border:0;border-radius:10px;background:#e8ecea;color:#1c2b26;font:600 16px system-ui,sans-serif;box-shadow:none;cursor:pointer}
+#instalar .principal{background:#1c5c4a;color:#fff}
