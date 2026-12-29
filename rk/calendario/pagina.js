@@ -19,14 +19,22 @@
   const rotina = ler();
   if (!rotina) { $('erro').hidden = false; return; }
 
-  let hora = '';
+  // Um lembrete repetido vem como vários eventos. Aqui aparece em uma linha.
+  const itens = new Map();
+  let id = '', hora = '';
   for (const l of rotina.linhas) {
+    if (l.startsWith('UID:')) id = l.slice(4, l.lastIndexOf('-'));
     if (l.startsWith('DTSTART:')) hora = l.slice(17, 19) + ':' + l.slice(19, 21);
     if (!l.startsWith('SUMMARY:')) continue;
-    const li = document.createElement('li'), nome = document.createElement('span'), quando = document.createElement('span');
-    nome.textContent = l.slice(8).replace(/\\(.)/g, '$1');
-    quando.textContent = hora;
-    li.append(nome, quando);
+    if (!itens.has(id)) itens.set(id, { nome: l.slice(8).replace(/\\(.)/g, '$1'), horas: [] });
+    itens.get(id).horas.push(hora);
+  }
+  for (const { nome, horas } of itens.values()) {
+    const li = document.createElement('li'), texto = document.createElement('span'), quando = document.createElement('span');
+    horas.sort();
+    texto.textContent = nome;
+    quando.textContent = horas.length > 2 ? `${horas[0]} às ${horas.at(-1)} (${horas.length})` : horas.join(', ');
+    li.append(texto, quando);
     $('lista').append(li);
   }
 
